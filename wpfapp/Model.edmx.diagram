@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="af183b0e167f41f7992dc5861f1a4094" Name="Diagram1" ZoomLevel="55">
+        <EntityTypeShape EntityType="up01_8sem_2026Model.Addresses" Width="1.5" PointX="1.5" PointY="17.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="up01_8sem_2026Model.Apartments" Width="1.5" PointX="0.75" PointY="9.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="up01_8sem_2026Model.Buildings" Width="1.5" PointX="1.5" PointY="13.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="up01_8sem_2026Model.Debts" Width="1.5" PointX="3" PointY="6.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="up01_8sem_2026Model.DebtTypes" Width="1.5" PointX="0.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="up01_8sem_2026Model.Employees" Width="1.5" PointX="0.75" PointY="3.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="up01_8sem_2026Model.PaymentPeriods" Width="1.5" PointX="3.75" PointY="10.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="up01_8sem_2026Model.Payments" Width="1.5" PointX="6" PointY="6.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="up01_8sem_2026Model.People" Width="1.5" PointX="0.75" PointY="6.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="up01_8sem_2026Model.RequestHistory" Width="1.5" PointX="5.25" PointY="2.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="up01_8sem_2026Model.RequestStatuses" Width="1.5" PointX="0.75" PointY="20.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="up01_8sem_2026Model.ServiceRequests" Width="1.5" PointX="3" PointY="1.75" IsExpanded="true" />
+        <AssociationConnector Association="up01_8sem_2026Model.FK_Buildings_Addresses" ManuallyRouted="false" />
+        <AssociationConnector Association="up01_8sem_2026Model.FK_Apartments_Buildings" ManuallyRouted="false" />
+        <AssociationConnector Association="up01_8sem_2026Model.FK_Debts_Apartments" ManuallyRouted="false" />
+        <AssociationConnector Association="up01_8sem_2026Model.FK_Payments_Apartments" ManuallyRouted="false" />
+        <AssociationConnector Association="up01_8sem_2026Model.FK_ServiceRequests_Apartments" ManuallyRouted="false" />
+        <AssociationConnector Association="up01_8sem_2026Model.FK_Debts_People" ManuallyRouted="false" />
+        <AssociationConnector Association="up01_8sem_2026Model.FK_Debts_Types" ManuallyRouted="false" />
+        <AssociationConnector Association="up01_8sem_2026Model.FK_RequestHistory_Employees" ManuallyRouted="false" />
+        <AssociationConnector Association="up01_8sem_2026Model.FK_ServiceRequests_Employees" ManuallyRouted="false" />
+        <AssociationConnector Association="up01_8sem_2026Model.FK_Payments_Periods" ManuallyRouted="false" />
+        <AssociationConnector Association="up01_8sem_2026Model.FK_Payments_People" ManuallyRouted="false" />
+        <AssociationConnector Association="up01_8sem_2026Model.FK_ServiceRequests_People" ManuallyRouted="false" />
+        <AssociationConnector Association="up01_8sem_2026Model.FK_RequestHistory_Requests" ManuallyRouted="false" />
+        <AssociationConnector Association="up01_8sem_2026Model.FK_RequestHistory_Statuses" ManuallyRouted="false" />
+        <AssociationConnector Association="up01_8sem_2026Model.FK_ServiceRequests_Statuses" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
